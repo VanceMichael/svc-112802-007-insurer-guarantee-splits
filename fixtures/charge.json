@@ -1,0 +1,30 @@
+[
+  {
+    "id": "C1",
+    "billFrom": "H1",
+    "chargeNo": "180",
+    "caseId": "GU-6",
+    "kind": "lab",
+    "currency": "CNY",
+    "minor": 310000
+  },
+  {
+    "id": "C2",
+    "billFrom": "H2",
+    "chargeNo": "180",
+    "caseId": "GU-6",
+    "kind": "room",
+    "currency": "CNY",
+    "minor": 680000
+  },
+  {
+    "id": "C1-R",
+    "billFrom": "H1",
+    "chargeNo": "186",
+    "caseId": "GU-6",
+    "kind": "lab",
+    "currency": "CNY",
+    "minor": 270000,
+    "replaces": "180"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "GW-6",
+    "ref": "transfer-T6",
+    "cycle": "close-12-07",
+    "confirmed": true,
+    "billFrom": "H1",
+    "chargeNo": "180",
+    "policyMinor": 32000
+  },
+  {
+    "id": "GW-9",
+    "ref": "transfer-T9",
+    "cycle": "close-12-08",
+    "confirmed": false,
+    "billFrom": "H2",
+    "chargeNo": "180",
+    "policyMinor": 71000
+  },
+  {
+    "id": "GW-11",
+    "ref": "transfer-T6",
+    "cycle": "close-12-09",
+    "confirmed": true,
+    "billFrom": "H1",
+    "chargeNo": "180",
+    "policyMinor": 3750,
+    "kind": "退款"
+  }
+]

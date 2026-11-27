@@ -1,0 +1,34 @@
+[
+  {
+    "id": "GU-6",
+    "member": "SYN-P50",
+    "policyCurrency": "USD",
+    "capMinor": 160000,
+    "shareBp": 8000,
+    "scope": {
+      "H1": [
+        "visit",
+        "lab"
+      ],
+      "H2": [
+        "visit",
+        "lab",
+        "room"
+      ]
+    },
+    "validTo": "2026-12-15"
+  },
+  {
+    "id": "GU-7",
+    "member": "SYN-P51",
+    "policyCurrency": "USD",
+    "capMinor": 83000,
+    "shareBp": 7000,
+    "scope": {
+      "H1": [
+        "visit"
+      ]
+    },
+    "validTo": "2026-12-06"
+  }
+]

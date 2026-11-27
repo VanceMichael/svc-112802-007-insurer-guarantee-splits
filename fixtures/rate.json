@@ -1,0 +1,18 @@
+[
+  {
+    "id": "FX-7",
+    "foreign": "CNY",
+    "policy": "USD",
+    "ratioNumerator": 138,
+    "ratioDenominator": 1000,
+    "asOf": "2026-12-04"
+  },
+  {
+    "id": "FX-8",
+    "foreign": "CNY",
+    "policy": "USD",
+    "ratioNumerator": 142,
+    "ratioDenominator": 1000,
+    "asOf": "2026-12-05"
+  }
+]
