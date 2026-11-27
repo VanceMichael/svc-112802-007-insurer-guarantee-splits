@@ -6,7 +6,9 @@
     "caseId": "GU-6",
     "kind": "lab",
     "currency": "CNY",
-    "minor": 310000
+    "minor": 310000,
+    "serviceDay": "2026-12-04",
+    "occurredAt": "2026-12-04T14:18:00+08:00"
   },
   {
     "id": "C2",
@@ -15,7 +17,9 @@
     "caseId": "GU-6",
     "kind": "room",
     "currency": "CNY",
-    "minor": 680000
+    "minor": 680000,
+    "serviceDay": "2026-12-05",
+    "occurredAt": "2026-12-05T12:25:00+08:00"
   },
   {
     "id": "C1-R",
@@ -25,6 +29,7 @@
     "kind": "lab",
     "currency": "CNY",
     "minor": 270000,
-    "replaces": "180"
+    "replaces": "180",
+    "serviceDay": "2026-12-04"
   }
 ]

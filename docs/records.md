@@ -10,3 +10,4 @@
 | `rate.json` | ratioNumerator/ratioDenominator 是原币最小单位换政策币最小单位的签约比率 |
 | `charge.json` | chargeNo 只在发票方范围内唯一，kind 为诊疗或押金，replaces 指同院被更正票据 |
 | `gateway.json` | ref 是保险方付款引用，cycle 对应处理批次，confirmed 表示该回执已确定到账 |
+| `handoff.json` | approvedAt 是接收院接手时点，depositMinor 用 depositCurrency 表示原院确认收下的押金金额 |

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "HO61",
+    "caseId": "GU-6",
+    "fromHospital": "H1",
+    "toHospital": "H2",
+    "approvedAt": "2026-12-05T09:30:00+08:00",
+    "depositCurrency": "CNY",
+    "depositMinor": 48000
+  }
+]
